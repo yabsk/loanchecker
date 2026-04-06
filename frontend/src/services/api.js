@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8081/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://loanchecker-production.up.railway.app';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
@@ -13,7 +13,7 @@ const api = axios.create({
 export const registerUser = async (userData) => {
   // Mocking phone inclusion if backend doesn't support it yet
   const response = await api.post('/users/register', userData);
-  return response.data; 
+  return response.data;
 };
 
 export const forgotPassword = async (identifier) => {
