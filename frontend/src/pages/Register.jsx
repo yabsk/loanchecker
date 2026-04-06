@@ -69,7 +69,7 @@ export default function Register() {
               <Shield size={28} className="text-primary" />
             </div>
             <h1>Create Account</h1>
-            <p>Join LendWise - Premium Loan Checker</p>
+            <p>Join NovaLend - Premium Loan Checker</p>
           </div>
 
           {error && (
